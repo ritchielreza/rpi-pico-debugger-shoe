@@ -6,11 +6,12 @@
 	(paper "A4")
 	(title_block
 		(title "Raspberry Pi Pico Debugger Shoe")
-		(date "2021-05-12")
-		(rev "v02")
+		(date "2026-12-26")
+		(rev "v01")
+		(comment 1 "Adapted from Shawn Himel's work")
 		(comment 2 "https://creativecommons.org/licenses/by/4.0/")
 		(comment 3 "License: CC BY 4.0")
-		(comment 4 "Author: Shawn Hymel")
+		(comment 4 "Author: Ritchiel Reza")
 	)
 	(lib_symbols
 		(symbol "150060VS75000:150060VS75000"
